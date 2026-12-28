@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CertiNest - Bulk Certificate Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CertiNest</h1>
+    <p>Bulk Digital Certificate Generator</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Create Certificates in Bulk</h2>
+      <p>Generate individual certificates for every participant.</p>
+    </section>
+
+    <section class="generator">
+      <h2>Certificate Details</h2>
+
+      <form id="certificateForm">
+        <label for="organization">Organization Name</label>
+        <input id="organization" placeholder="Enter organization name" required>
+
+        <label for="event">Course / Event Name</label>
+        <input id="event" placeholder="Enter course or event name" required>
+
+        <label for="date">Certificate Date</label>
+        <input id="date" type="date" required>
+
+        <label for="participants">Participant Names (one per line)</label>
+        <textarea id="participants" placeholder="Arun Kumar&#10;Priya S&#10;Rahul M" required></textarea>
+
+        <button type="submit">Generate Certificates</button>
+      </form>
+
+      <div id="result"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
